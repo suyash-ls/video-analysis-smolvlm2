@@ -1,0 +1,10 @@
+[project]
+name = "video-analysis-smolvlm2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "av>=16.0.1",
+    "mlx-vlm>=0.3.9",
+]
